@@ -1,0 +1,31 @@
+{
+  "extract_date": "2026-12-26",
+  "establishments": 82168,
+  "rated": 72055,
+  "awaiting_inspection": 7292,
+  "rated_5_pct": 68.6,
+  "rated_0_to_2": 4199,
+  "rated_0_to_2_pct": 5.8,
+  "eating_out_rated": 36396,
+  "eating_out_rated_0_to_2_pct": 6.5,
+  "with_location": 67400,
+  "without_postcode": 10961,
+  "low_rated_worst_component": {
+    "establishments": 4167,
+    "hygiene": 792,
+    "structural": 1935,
+    "management": 2008
+  },
+  "near_example": {
+    "name": "Trafalgar Square",
+    "longitude": -0.1281,
+    "latitude": 51.508,
+    "metres": 500,
+    "rated": 525.0,
+    "rated_0_to_2": 52.0,
+    "rated_5_pct": 63.4,
+    "rated_0_to_2_pct": 9.9,
+    "furthest_m": 500.0
+  },
+  "geo_query_used_2dsphere_index": true
+}
